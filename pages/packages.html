@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TravelX Pro — Packages</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="logo" href="home.html"><img src="../assets/images/logo.svg" alt="TravelX Pro logo"></a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="section">
+        <h1>Travel Packages</h1>
+        <div class="filters">
+          <label>Location
+            <select id="filter-location">
+              <option value="all">All</option>
+            </select>
+          </label>
+          <label>Duration
+            <select id="filter-duration">
+              <option value="all">All</option>
+              <option value="3-5">3–5 days</option>
+              <option value="6-9">6–9 days</option>
+              <option value="10+">10+ days</option>
+            </select>
+          </label>
+          <label>Price
+            <select id="filter-price">
+              <option value="all">All</option>
+              <option value="budget">&lt;$1000</option>
+              <option value="mid">$1000–$3000</option>
+              <option value="lux">&gt;$3000</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="packages-grid" class="grid packages-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 TravelX Pro.</p>
+      </div>
+    </footer>
+
+    <script src="../js/packages-data.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

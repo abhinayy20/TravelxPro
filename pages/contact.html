@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TravelX Pro — Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="logo" href="home.html"><img src="../assets/images/logo.svg" alt="TravelX Pro logo"></a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="container">
+      <section class="section contact-section">
+        <h1>Contact Us</h1>
+        <div class="grid contact-grid">
+          <div class="card contact-card">
+            <form id="contact-form">
+              <input type="hidden" id="contact-package" name="package">
+              <label>Name<input type="text" id="contact-name" required></label>
+              <label>Email<input type="email" id="contact-email" required></label>
+              <label>Message<textarea id="contact-message" rows="5" required></textarea></label>
+              <button type="submit" class="btn">Send Message</button>
+              <p id="contact-success" class="muted" style="display:none; margin-top:10px;">Thanks! We'll get back to you shortly.</p>
+            </form>
+          </div>
+          <div class="card map-card">
+            <h3>Our Office</h3>
+            <p>123 Travel Lane, City, Country</p>
+            <div class="map-wrap">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0860580349133!2d-122.41941508468222!3d37.77492977975826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808cb0b0c7f7%3A0x8f1b8d2f3f5f0a0a!2sSan+Francisco%2C+CA!5e0!3m2!1sen!2sus!4v1614529797619!5m2!1sen!2sus" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 TravelX Pro.</p>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

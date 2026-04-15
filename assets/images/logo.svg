@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40">
+  <rect rx="8" width="160" height="40" fill="none" />
+  <g fill="#ffffff" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="18">
+    <text x="10" y="24">Travel</text>
+    <text x="72" y="24" fill="#6ee7b7">X</text>
+    <text x="86" y="24"> Pro</text>
+  </g>
+</svg>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TravelX Pro — Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="container nav-inner">
+        <a class="logo" href="home.html"><img src="../assets/images/logo.svg" alt="TravelX Pro logo"></a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="hero" style="background-image: url('https://source.unsplash.com/1600x900/?beach,resort');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Explore the world with TravelX Pro</h1>
+        <p>Handpicked packages, seamless bookings, unforgettable experiences.</p>
+
+        <div class="search-card">
+          <form id="home-search">
+            <input id="search-destination" type="text" placeholder="Destination (e.g., Bali, Paris)" />
+            <input id="search-date" type="date" />
+            <button type="submit" class="btn">Search</button>
+          </form>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section featured">
+        <h2>Featured Packages</h2>
+        <div class="grid featured-container"></div>
+      </section>
+
+      <section class="section testimonials">
+        <h2>What our travelers say</h2>
+        <div class="grid testimonials-grid">
+          <div class="card">
+            <p class="quote">"Amazing experience — flawless planning and unforgettable views."</p>
+            <p class="author">— Lina K.</p>
+          </div>
+          <div class="card">
+            <p class="quote">"Great value and top-notch guides. Will book again!"</p>
+            <p class="author">— Mark T.</p>
+          </div>
+          <div class="card">
+            <p class="quote">"Family-friendly and so relaxing. Highly recommend."</p>
+            <p class="author">— Aisha R.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-choose">
+        <h2>Why choose TravelX Pro</h2>
+        <div class="grid why-grid">
+          <div class="card"><h3>Curated Packages</h3><p>Hand-selected experiences for every traveler.</p></div>
+          <div class="card"><h3>Flexible Booking</h3><p>Easy changes and transparent pricing.</p></div>
+          <div class="card"><h3>Local Guides</h3><p>Trusted guides and authentic experiences.</p></div>
+          <div class="card"><h3>24/7 Support</h3><p>We're here whenever you need us.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 TravelX Pro. All rights reserved.</p>
+        <nav class="footer-nav">
+          <a href="home.html">Home</a>
+          <a href="packages.html">Packages</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="../js/packages-data.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
